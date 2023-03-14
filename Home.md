@@ -13,6 +13,7 @@ Nebi trebalo biti preteško, two-way communication sa serverom(JS/Python), ako n
 ### Members
 - Fran Geček
 - Nikola Bešenski
+- Hari Mičić
 
 ## Web Dev
 Modifikacija postojeće stranice, pitati da li se može koristiti kakav web framework(da baš nije čisto HTML/CSS/JS)
