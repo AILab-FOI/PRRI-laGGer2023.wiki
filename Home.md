@@ -49,6 +49,7 @@ Linux audio, glhf
 Trenutna ideja je naći abandonware igre koje nisu *pre* GPU intensive.
 ### Members
 - Tin Šiško
+- Mišo Zagorec
 
 ## Dokumentacija
 Svako svoje kreira svoje, kasnije će biti mergano sve u jedno. Plan je svaki section ima svoj GitHub wiki page.
