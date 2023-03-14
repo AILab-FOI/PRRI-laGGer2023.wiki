@@ -12,6 +12,7 @@ Cyberpunk stil, prva stvar je login screen(Figma pa implementacija)
 Nebi trebalo biti preteško, two-way communication sa serverom(JS/Python), ako nestane focus sa tab-a da se započne timeout od (20)min te nakon što istekne, gasi se instanca na serveru. 
 ### Members
 - Fran Geček
+- Nikola Bešenski
 
 ## Web Dev
 Modifikacija postojeće stranice, pitati da li se može koristiti kakav web framework(da baš nije čisto HTML/CSS/JS)
@@ -31,6 +32,7 @@ Treba kreirati bazu podataka, trenutna ideja je docker container.
 ### Members 
 - Nikola Huzjak 
 - Luka Brleković
+- Nikola Bešenski
 
 ## Chat system
 Web socketi.
