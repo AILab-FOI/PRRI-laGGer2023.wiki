@@ -33,6 +33,7 @@ Treba kreirati bazu podataka, trenutna ideja je docker container.
 - Nikola Huzjak 
 - Luka Brleković
 - Nikola Bešenski
+- David Škudar
 
 ## Chat system
 Web socketi.
