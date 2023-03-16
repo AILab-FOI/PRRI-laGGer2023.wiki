@@ -46,6 +46,7 @@ Web socketi.
 Linux audio, glhf
 ### Members 
 - Fran Geček
+- Mišo Zagorec
 
 ## Game selection & testing
 Trenutna ideja je naći abandonware igre koje nisu *pre* GPU intensive.
