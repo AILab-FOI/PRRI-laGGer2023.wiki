@@ -73,6 +73,9 @@ Setting up the VM
 5. `cd src`
 6. `./install.sh`
 7. Shut down VM and run one of the scripts above to forward your ports.
+8. Run the `start_root_first.sh` & `start.sh`
+9. Visit `http://localhost:49998/list_catridges?player_id=player2`
+10. You should be able to see the list of available games
 
 
 Setting up Development environment
