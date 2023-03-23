@@ -27,6 +27,8 @@ Modifikacija postojeće stranice, pitati da li se može koristiti kakav web fram
 Github skripte, nakon pusheva na main branch valjda se pokreće skripta za deploy i update?!?!?! Kad se pusha daje se notifikacija da se stranica update-a, save your progress, etc. 
 ### Members
 - Dominik Cvitković
+- Hrvoje Lukšić
+- Gabrijel Dubić
 
 ## User system/login
 Treba kreirati bazu podataka, trenutna ideja je docker container. 
@@ -47,6 +49,7 @@ Linux audio, glhf
 ### Members 
 - Fran Geček
 - Mišo Zagorec
+- Hrvoje Lukšić
 
 ## Game selection & testing
 Trenutna ideja je naći abandonware igre koje nisu *pre* GPU intensive.
