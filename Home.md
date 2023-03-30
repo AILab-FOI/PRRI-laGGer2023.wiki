@@ -110,10 +110,12 @@ In VS Code, you can check if your files use CRLF instead of LF.
 ![image](https://user-images.githubusercontent.com/76417428/228817680-00b83e91-e1fc-41ba-b695-c97788dbd5ac.png)
 
 This is simple to fix, just run:
+
 ```
 git config --global core.eol lf
 git config --global core.autocrlf input
 git rm -rf --cached . 
-git reset --hard HEAD```
+git reset --hard HEAD
+```
 
 All repo files you cloned should be LF now and you should be able to run shell scripts without any errors.
