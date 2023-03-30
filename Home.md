@@ -102,3 +102,17 @@ Prerequisites: ran `install.sh`, `start_root_first.sh`, `start.sh` & port forwar
 10. `cd ~` & `sudo apt-get install rsync`
 11. Test by creating a file in your shared folder(not on the VM) & run `./zsync.sh` in the `src` folder, if you get an error like `bash\r`, change the files line ending from CRLF to LF (easy in VSCode)
 12. Develop laGGer and take over the world
+
+
+Note: if you encounter error such as `/usr/bin/env: 'bash\r': No such file or directory` after cloning git repository and running shell scripts, it is because of CRLF - LF incompatibility.
+In VS Code, you can check if your files use CRLF instead of LF.
+
+![image](https://user-images.githubusercontent.com/76417428/228817680-00b83e91-e1fc-41ba-b695-c97788dbd5ac.png)
+
+This is simple to fix, just run:
+```
+git config --global core.eol lf
+git config --global core.autocrlf input
+git rm -rf --cached . 
+git reset --hard HEAD```
+All repo files you cloned should be LF now and you should be able to run shell scripts without any errors.
