@@ -115,4 +115,5 @@ git config --global core.eol lf
 git config --global core.autocrlf input
 git rm -rf --cached . 
 git reset --hard HEAD```
+
 All repo files you cloned should be LF now and you should be able to run shell scripts without any errors.
