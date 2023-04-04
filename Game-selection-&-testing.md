@@ -1,4 +1,4 @@
-##Upute za instalaciju igre
+## Upute za instalaciju igre
 Igre možete pronaći pomoću komande apt-cache search games koja će ispisati sve pakete koji u sebi sadrže riječ "games". Tijekom odabira treba pripaziti na opis paketa, jer neki paketi nisu igre. 
 Nakon što pronađete igru koju želite instalirati, potrebno se je pozicionirati u datoteku ~/src/catridges. U toj datoteci je potrebno kreirati datoteku s nazivom odabrane igre mkdir nazivIgre. Zatim možete kopirati sadržaj iz neke već postojeće datoteke npr. cp ~/src/catridges/freeciv/* nazivIgre i zalijepiti u novu datoteku. U novoj datoteci potrebno je izmijeniti sadržaj Dockerfile dokumenta, na način da se promijeni ime igre na liniji RUN apt-get update && apt-get install -y nazivIgre. Također potrebno je izbrisati thumbnail.png sliku (jer se radi o slici iz dokumenta koju smo kopirali) i preuzeti novu sliku naše igre. Za preuzimanje slike i postavljanje njezinog naziva možete koristiti komandu wget -O nazivSlike.png linkSlike.
 Ovaj proces možete ponoviti za više igara od jednom.
