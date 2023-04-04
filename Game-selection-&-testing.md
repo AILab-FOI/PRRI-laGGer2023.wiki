@@ -1,4 +1,4 @@
-##Naziv igre: morris
+## Naziv igre: morris
 Igra radi normalno, ali ima problem sa premalom rezolucijom ekrana. Kada se rezolucija u .json datoteci poveća, tijekom pokretanja javlja grešku Permission denied.
 ![image](https://user-images.githubusercontent.com/55455483/229839008-1228c984-3a87-4134-a887-b21016c422cd.png)
 Kada se nekoliko puta osvježi stranica igra proradi.
