@@ -39,3 +39,14 @@ Since we are aware that Midjourney might generate some visible artifacts in gene
 
 ### 5. Write CSS rules
 After we designed interfaces in Figma, we proceeded to translate these styles into code (CSS rules).
+
+## Current Design ideas
+### Login Screen
+![login1](https://kero.s-ul.eu/k0e8gDir)
+
+![login2](https://kero.s-ul.eu/Zp754OKX)
+
+### Main Web Page
+![main1](https://kero.s-ul.eu/2XL06s8r)
+
+![main2](https://kero.s-ul.eu/OBA29W3P)
