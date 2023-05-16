@@ -50,3 +50,8 @@ After we designed interfaces in Figma, we proceeded to translate these styles in
 ![main1](https://kero.s-ul.eu/2XL06s8r)
 
 ![main2](https://kero.s-ul.eu/OBA29W3P)
+
+# Currently implemented
+![screencapture-10-85-31-141-49998-list-catridges-2023-05-16-13_36_13](https://github.com/AILab-FOI/PRRI-laGGer2023/assets/100615786/c28f6280-b815-43ad-9157-e57da0653d04)  
+![screencapture-10-85-31-141-49998-list-catridges-2023-05-16-13_36_38](https://github.com/AILab-FOI/PRRI-laGGer2023/assets/100615786/44f640fb-ae8b-41ed-9449-6e80e121a93c)  
+![login](https://github.com/AILab-FOI/PRRI-laGGer2023/assets/100615786/50176777-3cd4-43ae-8e13-54a763d0eb1f)
