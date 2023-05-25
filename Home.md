@@ -29,6 +29,7 @@ Github skripte, nakon pusheva na main branch valjda se pokreće skripta za deplo
 - Dominik Cvitković
 - Hrvoje Lukšić
 - Gabrijel Dubić
+- David Škudar
 
 ## User system/login
 Treba kreirati bazu podataka, trenutna ideja je docker container. 
