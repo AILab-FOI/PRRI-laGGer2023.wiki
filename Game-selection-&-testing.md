@@ -13,10 +13,6 @@ Kada se nekoliko puta osvježi stranica, igra proradi.
 
 ![image](https://user-images.githubusercontent.com/55455483/229839048-d226887f-2702-4201-a8bc-3d7063940b63.png)
 
-## Naziv igre: monsterz
-Igra radi normalno, ali je usporena zbog slabih performansi poslužitelja.
-
-![image](https://user-images.githubusercontent.com/55455483/229839171-5653ddc5-1148-4f13-9e33-9d4a9db559ec.png)
 
 ## Naziv igre: lskat
 Igra radi normalno i nema nikakvih problema.
