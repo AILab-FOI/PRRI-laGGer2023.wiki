@@ -13,7 +13,7 @@ Kada se nekoliko puta osvježi stranica, igra proradi.
 
 ![image](https://user-images.githubusercontent.com/55455483/229839048-d226887f-2702-4201-a8bc-3d7063940b63.png)
 
-## Naziv igre: wesnoth
+## Naziv igre: monsterz
 Igra radi normalno, ali je usporena zbog slabih performansi poslužitelja.
 
 ![image](https://user-images.githubusercontent.com/55455483/229839171-5653ddc5-1148-4f13-9e33-9d4a9db559ec.png)
@@ -36,7 +36,7 @@ Igra radi normalno, ali je usporena tijekom rotacije kocke zbog slabih performan
 ## Naziv igre: wesnoth
 Igra radi dobro, ali je usporena zbog slabih performansi poslužitelja.
 
-![Snimka zaslona 2023-06-07 145949](https://github.com/AILab-FOI/PRRI-laGGer2023/assets/55455483/1caafeba-524b-4821-8231-30fba83cdbbd)
+![image](https://user-images.githubusercontent.com/55455483/229839321-de15ba52-ba20-466b-a6ce-d9110daace1b.png)
 
 ## Naziv igre: granatier
 Igra radi normalno i nema nikakvih problema.
