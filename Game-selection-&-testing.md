@@ -40,4 +40,5 @@ Igra radi dobro, ali je usporena zbog slabih performansi poslužitelja.
 Igra radi normalno i nema nikakvih problema.
 
 ![image](https://user-images.githubusercontent.com/55455483/229839342-7fb569ef-64fa-4d7b-9693-92b452b27a16.png)
-
+## Osvrt na testiranje igara
+Isprobano je preko 15 igara iz repozitorija paketa, ali se samo 6 igara može igrati na nekoj zadovoljavajućoj razini. Neke igre se ne žele ni pokrenuti, neke imaju problema s kontrolama, a neke se pokrenu i ne radi interakcija sa sučeljem. Većina igara koje su prošle na testu imaju poteškoća sa performansama sustava. Neke igre imaju problema s rezolucijom, odnosno odsječen je dio ekrana, a kada se promjeni njihova rezolucija u catridge_template.json dokumentu, problem nestaje, međutim tijekom pokretanja se javlja greška o nedozvoljenoj rezoluciji (koja vjerojatno usporava pokretanje same igre). 
