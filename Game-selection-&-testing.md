@@ -1,3 +1,5 @@
+## Lokacija video igara
+Sve datoteke LaGGer video igara se nalaze u datoteci catridges na putanji /home/lagger/src/catridges. Svaka datoteka video igre se sastoji od 3 dokumenta catridge_template.json, Dockerfile i thumbnail.png. Pomoću dokumenta Dockerfile možemo odrediti koja igra će se instalirati na Docker Image, te postaviti varijablu okoline PATH da uključuje vrijednost /usr/games/. Thumbnail.png je slika igre koja će predstavljati igru na listi mogućih igara. 
 ## Upute za instalaciju igre
 1. Igre možete pronaći pomoću komande `apt-cache search games` koja će ispisati sve pakete koji u sebi sadrže riječ "games". Tijekom odabira treba pripaziti na opis paketa, jer neki paketi nisu igre. 
 2. Nakon što pronađete igru koju želite instalirati, potrebno se je pozicionirati u datoteku `cd ~/src/catridges`. U toj datoteci je potrebno kreirati datoteku s nazivom odabrane igre `mkdir nazivIgre`. Zatim možete kopirati sadržaj iz neke već postojeće datoteke i zalijepiti u novu datoteku npr. `cp ~/src/catridges/freeciv/* nazivIgre`. 
