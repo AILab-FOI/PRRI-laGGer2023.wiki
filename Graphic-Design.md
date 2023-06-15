@@ -35,10 +35,12 @@ We used Midjourney to generate background images for our interfaces. Example of 
 `/imagine arcade console in cyberpunk urban city, colors cyan red magenta, neon, night time, dramatic lighting --ar 16:9`
 Since we are aware that Midjourney might generate some visible artifacts in generated pictures, we decided to turn them into pixel art as a way to mask imperfections. At first we tried to use a Mosaic filter in Adobe Photoshop, but we were not satisfied with results because this filter is rather simple and does not offer much room for customization. We searched up for software which can be used to convert images into pixel art and we discovered Pixelator. We decided to use it because it has many customizable options to get a style and look that we are searching for. We used the --ar argument to generate an image with aspect ratio of 16:9.
 
+Background images: [Backgrounds](https://imgur.com/a/VJh7g9U)
+
 ### 5. Write CSS rules
 After we designed interfaces in Figma, we proceeded to translate these styles into code (CSS rules).
 
-## Current Design ideas
+## Design ideas in Figma
 ### Login Screen
 ![login1](https://kero.s-ul.eu/k0e8gDir)
 
@@ -49,7 +51,7 @@ After we designed interfaces in Figma, we proceeded to translate these styles in
 
 ![main2](https://kero.s-ul.eu/OBA29W3P)
 
-# Currently implemented
+# Currently implemented in website
 ![screencapture-10-85-31-141-49998-list-catridges-2023-05-16-13_36_13](https://github.com/AILab-FOI/PRRI-laGGer2023/assets/100615786/c28f6280-b815-43ad-9157-e57da0653d04)  
 ![screencapture-10-85-31-141-49998-list-catridges-2023-05-16-13_36_38](https://github.com/AILab-FOI/PRRI-laGGer2023/assets/100615786/44f640fb-ae8b-41ed-9449-6e80e121a93c)  
 ![login](https://github.com/AILab-FOI/PRRI-laGGer2023/assets/100615786/50176777-3cd4-43ae-8e13-54a763d0eb1f)
