@@ -10,8 +10,6 @@
 
 [Pixelator](http://pixelatorapp.com/)
 
-[TailwindCSS](https://tailwindcss.com/)
-
 ## Style
 * cyberpunk
 * pixelart
