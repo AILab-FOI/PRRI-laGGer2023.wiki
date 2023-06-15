@@ -35,7 +35,7 @@ We used Midjourney to generate background images for our interfaces. Example of 
 `/imagine arcade console in cyberpunk urban city, colors cyan red magenta, neon, night time, dramatic lighting --ar 16:9`
 Since we are aware that Midjourney might generate some visible artifacts in generated pictures, we decided to turn them into pixel art as a way to mask imperfections. At first we tried to use a Mosaic filter in Adobe Photoshop, but we were not satisfied with results because this filter is rather simple and does not offer much room for customization. We searched up for software which can be used to convert images into pixel art and we discovered Pixelator. We decided to use it because it has many customizable options to get a style and look that we are searching for. We used the --ar argument to generate an image with aspect ratio of 16:9.
 
-Background images: [Backgrounds](https://imgur.com/a/VJh7g9U)
+Background images: [Backgrounds](https://imgur.com/a/iVPzD93)
 
 ### 5. Write CSS rules
 After we designed interfaces in Figma, we proceeded to translate these styles into code (CSS rules).
